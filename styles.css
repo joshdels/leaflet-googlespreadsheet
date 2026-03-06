@@ -1,0 +1,36 @@
+html body {
+  padding: 0px;
+  margin: 0px;
+}
+
+#map {
+  height: 100vh;
+   z-index: 10;
+}
+
+#details {
+  padding: 20px;
+  top: 30px;
+  right: 30px;
+  background-color: white;
+  position: absolute;
+  z-index: 200;
+  width: 300px;
+  height: 450px;
+  text-align: center;
+}
+
+#details h2 {
+  text-align: center;
+}
+
+#participants {
+  font-size: x-large;
+}
+
+.chart-container {
+  width: 100%;
+  max-width: 220px;
+  aspect-ratio: 1 / 1; 
+  margin: auto;
+}
